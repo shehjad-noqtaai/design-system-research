@@ -1,0 +1,109 @@
+@import "tailwindcss";
+
+/* Self-hosted Rubik font (match belletire.com) */
+@font-face {
+  font-family: "Rubik";
+  src: url("/_next-web/static/fonts/Rubik/Rubik-Light.woff") format("woff");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Rubik";
+  src: url("/_next-web/static/fonts/Rubik/Rubik-Regular.woff") format("woff");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Rubik";
+  src: url("/_next-web/static/fonts/Rubik/Rubik-Medium.woff") format("woff");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Rubik";
+  src: url("/_next-web/static/fonts/Rubik/Rubik-Bold.woff") format("woff");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Rubik";
+  src: url("/_next-web/static/fonts/Rubik/Rubik-Italic.woff") format("woff");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+
+:root {
+  /* Design System Colors from Figma */
+  --color-navy-500: #003b62; /* Card titles, emphasis text, avatars */
+  --color-blue-500: #126bc9; /* Primary button, borders */
+  --color-slate-500: #333333; /* Body text */
+  --color-white: #ffffff; /* Card backgrounds, text on dark backgrounds */
+  --color-grey-200: #f0f1f3; /* Section background */
+  --color-grey-500: #dadce0; /* FAQ section background */
+  --color-black-500: #121212; /* Customer names, emphasis text */
+  --color-yellow-500: #facc15; /* Star ratings */
+  
+  /* Base Colors */
+  --background: #ffffff;
+  --foreground: #171717;
+  
+  /* Typography */
+  --font-brand: "Rubik", -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-sans: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+  
+  /* Spacing */
+  --spacing-xs: 0.25rem; /* 4px */
+  --spacing-sm: 0.5rem; /* 8px */
+  --spacing-md: 1rem; /* 16px */
+  --spacing-lg: 1.5rem; /* 24px */
+  --spacing-xl: 2rem; /* 32px */
+  --spacing-2xl: 2.5rem; /* 40px */
+}
+
+@theme inline {
+  /* Semantic Color Aliases */
+  --color-primary: var(--color-blue-500);
+  --color-surface: var(--color-white);
+  --color-text: var(--color-slate-500);
+  --color-emphasis: var(--color-navy-500);
+  --color-muted: var(--color-grey-200);
+  --color-faq: var(--color-grey-500);
+  --color-ink: var(--color-black-500);
+  --color-rating: var(--color-yellow-500);
+  
+  /* Base Colors */
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  
+  /* Typography */
+  --font-sans: var(--font-sans);
+  --font-mono: var(--font-mono);
+  --font-brand: var(--font-brand);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  }
+}
+
+@layer base {
+  body {
+    background: var(--background);
+    color: var(--foreground);
+    font-family: var(--font-brand);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+}
